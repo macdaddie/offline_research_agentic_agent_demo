@@ -1,0 +1,341 @@
+// Document Attributes
+:source-highlighter: highlight.js
+:highlightjs-theme: monokai
+:source-language: bash
+:icons: font
+// Required for the kbd[] macro to work
+:experimental:
+// Image directory
+// :imagesdir: <insert relative path to image directory here>
+// force the base64 embedding of images
+:data-uri:
+// enables the representation of mathematical formulae using STEM
+:stem:
+// you can use ‘left’ or ‘right’ instead of ’true’ if you want the toc off to the side
+// PlantUML document attributes
+:plantuml-jar-path: /usr/local/bin/plantuml.jar
+:plantuml-format: svg
+:diagram-cache-path: ./.diagram-cache
+:toc: right 
+:toclevels: 3
+:toc-title: Table of Contents
+:sectnums:
+// set up the appendix caption and number series
+:appendix-caption: Appendix
+:appendix-number: 0
+// :leveloffset: +1 // pushes included document section headings down one level
+// Github Specific attributes
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:author: Charles Webster
+:email: charles.webster@kyndryl.com
+:revdate: {docdate}
+// Custom Stylesheet - specifically the one I made for kyndryl
+// :stylesheet: kyndryl_document_standard.css
+// :stylesdir: /Volumes/Charles10/charles/IT/languages/asciidoc/css_templates/css/
+
+// Main Document
+= Agentic AI Offline CLI Demo
+
+== Overview
+
+This demo illustrates the concept of *Agentic AI* using an **offline**, **CLI-based**, and **LLM-powered** workflow.  
+It demonstrates how multiple autonomous agents collaborate to plan, research, and produce a final output using local language models and shell-based orchestration.
+
+The demo is:
+- 🧠 **Educational** — it visually explains how Agentic AI differs from traditional AI.
+- ⚙️ **Fully offline** — powered by local models from *Ollama*.
+- 💻 **CLI-native** — presented using *Charm's Gum* and *tmux* for a cinematic experience.
+
+---
+
+== What is Agentic AI?
+
+=== Traditional AI / LLMs
+
+Traditional AI (or standard LLMs) are *reactive*:  
+They respond directly to a prompt with a single output and have no awareness of broader context or goals.
+
+Example:
+[source,txt]
+----
+> Summarize this article.
+→ Produces a one-off summary.
+----
+
+=== Agentic AI
+
+Agentic AI systems are *goal-driven*:  
+They use LLMs as reasoning engines that plan, coordinate tools, and perform multi-step tasks autonomously.
+
+An Agentic system:
+1. **Plans** how to achieve a goal.
+2. **Delegates** tasks to specialized agents.
+3. **Reflects** on intermediate results.
+4. **Produces** a coherent final output.
+
+Example:
+[source,txt]
+----
+> Make a two-slide summary of this article.
+→ Plans tasks, extracts insights, drafts content, builds slides.
+----
+
+Agentic AI transforms LLMs from *passive responders* into *autonomous collaborators*.
+
+== Demo Architecture
+
+This demo simulates an **Agentic pipeline** with three local agents:
+
+[plantuml]
+----
+@startuml
+actor User
+rectangle "Agentic CLI Demo" {
+  User --> Planner
+  Planner --> Researcher
+  Researcher --> Writer
+  Writer --> User : Final Report
+}
+@enduml
+----
+
+Each agent performs a distinct function:
+|===
+| Agent | Responsibility | Output
+
+| Planner | Breaks down the user's goal into actionable steps | `plan.txt`
+| Researcher | Analyzes local data sources and extracts insights | `research.txt`
+| Writer | Synthesizes findings into a final report | `report.txt`
+|===
+
+Logs are streamed in real-time via `tmux` panes, so the user can observe how agents collaborate.
+
+
+== Technology Stack
+
+[cols="3*", options="header"]
+|===
+| Layer | Tool | Purpose
+| LLM Backend | *Ollama* (`mistral`, `llama3`, etc.) | Offline reasoning
+| Agent Logic | *Python + LangChain* | Agent orchestration
+| CLI UI | *Charm Gum* | Interactive, styled command-line experience
+| Logging | *tmux* + Python logging | Real-time process streaming
+|===
+
+
+== Setup
+
+=== Install Dependencies
+
+[source,bash]
+----
+brew install ollama charmbracelet/tap/gum python3 tmux
+pip install langchain langchain_community
+ollama pull mistral
+----
+
+=== Project Structure
+
+[source,txt]
+----
+agentic-demo/
+├── main.sh
+├── agents/
+│   ├── planner.py
+│   ├── researcher.py
+│   └── writer.py
+├── data/
+│   └── renewable_energy.txt
+└── logs/
+    ├── planner.log
+    ├── researcher.log
+    └── writer.log
+----
+
+---
+
+== Implementation
+
+=== Planner Agent
+
+[source,python]
+----
+# agents/planner.py
+import logging
+from langchain.llms import Ollama
+
+logging.basicConfig(filename="logs/planner.log", level=logging.INFO)
+llm = Ollama(model="mistral")
+
+def plan(goal: str):
+    logging.info(f"Planning task for goal: {goal}")
+    prompt = f"You are a planner agent. Break down this goal into steps: {goal}"
+    result = llm(prompt)
+    logging.info(f"Plan generated:\n{result}")
+    return result
+
+if __name__ == "__main__":
+    import sys
+    print(plan(sys.argv[1]))
+----
+
+=== Researcher Agent
+
+[source,python]
+----
+# agents/researcher.py
+import logging
+from langchain.llms import Ollama
+
+logging.basicConfig(filename="logs/researcher.log", level=logging.INFO)
+llm = Ollama(model="mistral")
+
+def research(plan: str):
+    logging.info("Starting research based on plan.")
+    with open("data/renewable_energy.txt") as f:
+        text = f.read()
+    prompt = f"You are a researcher. Based on this plan:\n{plan}\nExtract insights from:\n{text}"
+    result = llm(prompt)
+    logging.info(f"Research summary:\n{result}")
+    return result
+
+if __name__ == "__main__":
+    import sys
+    print(research(sys.argv[1]))
+----
+
+=== Writer Agent
+
+[source,python]
+----
+# agents/writer.py
+import logging
+from langchain.llms import Ollama
+
+logging.basicConfig(filename="logs/writer.log", level=logging.INFO)
+llm = Ollama(model="mistral")
+
+def write_report(research: str):
+    logging.info("Composing final report.")
+    prompt = f"You are a writer agent. Write a concise report based on these findings:\n{research}"
+    result = llm(prompt)
+    logging.info(f"Final report:\n{result}")
+    return result
+
+if __name__ == "__main__":
+    import sys
+    print(write_report(sys.argv[1]))
+----
+
+== Main Orchestrator
+
+[source,bash]
+----
+#!/bin/bash
+set -e
+
+mkdir -p logs
+clear
+gum style --border double --margin "1 2" --padding "1 2" --border-foreground 212 \
+  "🧠 Agentic AI Demo" "Demonstrating multi-agent reasoning offline."
+
+GOAL=$(gum input --placeholder "Enter a goal (e.g. Generate a report on renewable energy)")
+gum style --foreground 212 "🎯 Goal: $GOAL"
+
+SESSION="agentic_demo"
+tmux new-session -d -s $SESSION
+tmux split-window -h -t $SESSION
+tmux send-keys -t $SESSION:0.0 "tail -f logs/planner.log" C-m
+tmux send-keys -t $SESSION:0.1 "tail -f logs/researcher.log" C-m
+tmux split-window -v -t $SESSION:0.1
+tmux send-keys -t $SESSION:0.2 "tail -f logs/writer.log" C-m
+
+gum spin --spinner line --title "Planning..." -- python3 agents/planner.py "$GOAL" > logs/planner_output.txt
+PLAN=$(cat logs/planner_output.txt)
+gum style --border rounded --border-foreground 212 "📋 Plan Generated:" "$PLAN"
+
+gum spin --spinner globe --title "Researching..." -- python3 agents/researcher.py "$PLAN" > logs/research_output.txt
+RESEARCH=$(cat logs/research_output.txt)
+gum style --border rounded --border-foreground 221 "🔍 Research Complete:" "$RESEARCH"
+
+gum spin --spinner monkey --title "Writing Report..." -- python3 agents/writer.py "$RESEARCH" > logs/final_report.txt
+REPORT=$(cat logs/final_report.txt)
+gum style --border double --border-foreground 212 "🪶 Final Report:" "$REPORT"
+
+gum confirm "Open tmux to view agent logs?" && tmux attach -t $SESSION
+gum style --foreground 212 "✅ Done! All agents completed."
+----
+
+Make the script executable:
+[source,bash]
+----
+chmod +x main.sh
+----
+
+---
+
+== Running the Demo
+
+[source,bash]
+----
+./main.sh
+----
+
+The following sequence occurs:
+1. The user inputs a goal via a Gum prompt.
+2. The planner agent generates an action plan.
+3. The researcher agent extracts insights from local data.
+4. The writer agent composes the final report.
+5. Logs are displayed in parallel `tmux` panes.
+
+=== Example Output
+
+[source,terminal]
+----
+🧠 Agentic AI Demo
+🎯 Goal: Generate a short report on renewable energy.
+
+📋 Plan Generated:
+1. Identify renewable sources.
+2. Summarize key developments.
+3. Compile findings into report.
+
+🔍 Research Complete:
+Solar and wind energy are growing at 15% annually...
+
+🪶 Final Report:
+Renewable energy is accelerating globally...
+----
+
+---
+
+== Extending the Demo
+
+| Enhancement | Description |
+|--------------|--------------|
+| **Memory Agent** | Add a persistent state file for multi-session context |
+| **Reflection Loop** | Introduce an evaluator agent for self-correction |
+| **CrewAI Integration** | Replace Python glue with structured multi-agent framework |
+| **Tool Use** | Allow researcher to call local shell utilities for data parsing |
+| **Config File** | Add YAML config for model and agent parameters |
+
+---
+
+== Summary
+
+This demo showcases *Agentic AI* as a system of **coordinating LLM-driven agents**.  
+It contrasts traditional reactive AI with a goal-oriented, multi-step reasoning architecture — all within a stylish, offline CLI environment.
+
+By combining:
+- *Ollama* for local models,  
+- *LangChain* for orchestration,  
+- *Gum* for UI, and  
+- *tmux* for observability,  
+
+you create a compelling, teachable, and fully self-contained demonstration of **Agentic AI in action**.
