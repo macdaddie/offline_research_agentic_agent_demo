@@ -1,0 +1,16 @@
+INFO:root:Writer: Composing final report.
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+INFO:root:Writer: Final report:
+ Title: Expert Enterprise Architect Profile - Charles Storm Webster
+
+Charles Storm Webster is an accomplished Enterprise Architect with a diverse skill set encompassing cloud computing, managed services, and large-scale IT infrastructure design. His key competencies include enterprise and solution architecture, managed services & ITIL frameworks, multi-cloud & hybrid IT strategy, database development, application management, and performance & capacity optimization.
+
+Throughout his career, Charles has demonstrated a proven ability to drive business transformation, technical innovation, and customer success in mission-critical environments. He has worked extensively with cloud platforms such as AWS, Azure, VMware, and OpenShift, and enterprise storage solutions like Dell EMC and NetApp.
+
+Proficient in operating systems including Linux, UNIX, Windows, and macOS, and database systems such as Oracle, MySQL, Microsoft SQL Server, Charles also has expertise in security & compliance, DevOps & automation tools like Kubernetes, Liquibase, Terraform, Ansible, and ITIL frameworks.
+
+Some of his major achievements include transforming a manual order management process into an automated Azure-based solution for a premier social media company, architecting successful hybrid cloud services for Vodafone's US expansion, and leading the design of a multi-site Oracle RAC Stretch Cluster powering Europe’s largest e-commerce event.
+
+Currently, Charles holds the position of Customer Enterprise Architect (Jan 2022 – Present), where he is responsible for workflow automation, network modernization, strategic business growth, and proof of concept development. Prior to this, he has held positions as Solution Consultant (Cloud) at Vodafone US, Technical Service Director at Vodafone US, Lead Hosting Solution Manager at Cable & Wireless Worldwide, and Hosting Solution Manager at Cable & Wireless, among others.
+
+Charles is currently pursuing the Azure AI Engineer certification and holds several other certifications such as AWS Certified Solutions Architect, Red Hat OpenShift, Oracle 9i & 8i OCP, Cisco CCNA, and ITIL Foundations. He earned a Bachelor of Science (BSc/Hons) in Information Technology from the University of Teesside.

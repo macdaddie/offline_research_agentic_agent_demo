@@ -1,0 +1,181 @@
+Name: Charles Storm Webster
+
+Enterprise Architect | Cloud & Managed Services Expert
+
+Summary
+
+Customer Enterprise Architect with extensive experience in cloud
+computing, managed services, and large-scale IT infrastructure design. A
+leader in technical account management, solution architecture, and
+service design, specializing in hybrid cloud, enterprise storage, and
+high-performance computing. Proven ability to drive business
+transformation, technical innovation, and customer success in 24/7
+mission-critical environments.
+
+Key Skills
+
++-----------------------------------+-----------------------------------+
+| Enterprise & Solution             | Cloud & Virtualization (AWS,      |
+| Architecture                      | VMware, OpenShift)                |
++-----------------------------------+-----------------------------------+
+| Managed Services & ITIL           | Technical Account Management &    |
+| Frameworks                        | Pre-Sales                         |
++-----------------------------------+-----------------------------------+
+| Multi-Cloud & Hybrid IT Strategy  | Zero Trust Security & Compliance  |
++-----------------------------------+-----------------------------------+
+| Enterprise Storage & SAN          | Performance & Capacity            |
+| Architecture                      | Optimization                      |
++-----------------------------------+-----------------------------------+
+| Database Dev, Design & Management | Application Management            |
++-----------------------------------+-----------------------------------+
+
+Major Achievements
+
+- Workflow Automation: Transformed a Excel-based order management
+  process into an Azure-based automated solution for provisioning to a
+  premier social media company. Led data analysis, solution design,
+  cloud architecture, and database DevOps, managing a team of developers
+  and an architect. Built ETL pipelines, ran Agile Kanban & daily
+  standups.
+
+- Cloud Expansion: Architected successful 65,000-device, 750 Virtual
+  Load Balancer model, and 1,600 firewall proposals to scale enterprise
+  hybrid cloud services.
+
+- Hybrid Cloud Growth: Spearheaded Vodafone’s cloud market expansion in
+  the US, delivering solutions for Fortune 500 customers.
+
+- Enterprise Transformation: Led $30M/year managed service
+  transformation, optimizing cloud & security for a global financial
+  institution.
+
+- Disaster-Resilient Architecture: Designed a multi-site Oracle RAC
+  Stretch Cluster powering Europe’s largest e-commerce event.
+
+- Infrastructure Modernization: Delivered ERP Managed Services on Oracle
+  E-Business Suite, driving digital transformation for enterprise
+  clients.
+
+Professional Experience
+
+Customer Enterprise Architect (Jan 2022 – Present)
+
+- Workflow Automation: Transformed a manual, Excel-based order
+  management process into an Azure-based automated solution for compute
+  infrastructure provisioning at a premier social media company. Led
+  data analysis, solution design, cloud architecture, and database
+  DevOps, managing a team of developers and an architect. Built ETL
+  pipelines, ran Agile Kanban & daily standups, and reported to the VP
+  of the account.
+
+- Network Modernization: Project-managed the migration of an aging
+  3,000-device mission-critical network infrastructure to a new service
+  provider for a major UK financial institution. Ensured minimal
+  downtime, compliance with security and financial regulations, and
+  seamless transition of services.
+
+- Strategic Business Growth: Authored business-technical points-of-view
+  to support whitespace discovery and new-label growth strategies,
+  driving innovation and differentiation in the market.
+
+- Proof of Concept Development: Led a cloud-based PoC for weather-driven
+  infrastructure scaling, integrating external meteorological data into
+  adaptive cloud workload optimization.
+
+Solution Consultant (Cloud) – Vodafone US
+
+Dec 2016 – 2022 | USA
+
+- Designed and delivered cloud and security solutions for enterprise
+  customers.
+
+- Acted as C-Level advisor, providing technical authority & pre-sales
+  support for multi-cloud adoption.
+
+- Developed hybrid cloud architectures integrating AWS, VMware, and
+  OpenShift technologies.
+
+- Defined service strategies optimizing high-availability, performance,
+  and cost.
+
+Technical Service Director – Vodafone US
+
+Aug 2012 – Nov 2016 | USA
+
+- Managed a $90M+ enterprise IT contract, providing hybrid cloud
+  solutions & infrastructure optimization.
+
+- Led pre-sales and post-sales technical engagements, ensuring customer
+  success & operational excellence.
+
+- Implemented AI-driven IT operations, cutting downtime by 40%.
+
+Lead Hosting Solution Manager – Cable & Wireless Worldwide
+
+Nov 2009 – Aug 2012 | UK
+
+- Designed high-availability hosting solutions for C&WW’s largest
+  managed services customer (700+ devices, £65M contract).
+
+- Led performance, capacity, and resilience strategies, reducing
+  downtime & costs.
+
+Hosting Solution Manager – Cable & Wireless
+
+June 2007 – Nov 2009 | UK
+
+- Delivered ITIL-driven performance & availability management, improving
+  cloud & hosting services.
+
+- Optimized enterprise infrastructure for major banking, media, and
+  airline customers.
+
+New Product Development Service Designer – Cable & Wireless
+
+May 2004 – June 2007 | UK
+
+- Developed next-gen managed services, integrating cloud, security, and
+  data center solutions.
+
+- Designed & transitioned a large-scale media content management system,
+  ensuring zero downtime migration.
+
+Previous
+
+- Team Lead: Oracle Managed Services – Energis - April 2000 - May 2004
+
+- Senior Oracle DBA – Pindar Systems Ltd: November 1999 – April 2000
+
+- IT Systems Manager - Pearson Harper Ltd: October 1995 – November 1999
+
+Certifications & Training
+
+- Azure AI Engineer (In Progress)
+
+- AWS Certified Solutions Architect
+
+- Red Hat OpenShift
+
+- Oracle 9i & 8i OCP, Oracle Applications
+
+- Cisco CCNA
+
+- ITIL Foundations
+
+Education
+
+- Bachelor of Science (BSc/Hons) in Information Technology (2:1) –
+  University of Teesside
+
+Technical Proficiencies
+
++----------------------+----------------------+-----------------------+
+| Cloud Platforms:     | Enterprise Storage:  | Security &            |
+| AWS, Azure, VMware,  | Dell EMC, NetApp,    | Compliance: Zero      |
+| OpenShift            | SAN                  | Trust, IAM, SIEM      |
++----------------------+----------------------+-----------------------+
+| Operating Systems:   | Database Systems:    | DevOps & Automation:  |
+| Linux, UNIX,         | Oracle, MySQL,       | Kubernetes,           |
+| Windows, macOS       | Microsoft SQL Server | Liquibase, Terraform, |
+|                      |                      | Ansible               |
++----------------------+----------------------+-----------------------+

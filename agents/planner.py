@@ -30,6 +30,14 @@ as a standalone utility from the command line. All dependencies
 should be installed in the active virtual environment.
 """
 
+import warnings
+
+warnings.filterwarnings(
+    "ignore",
+    category=UserWarning,
+    module="langchain_core._api.deprecation",
+)
+
 import logging
 from langchain_ollama import OllamaLLM
 from langchain_core.prompts import PromptTemplate

@@ -31,6 +31,13 @@ should be installed in the active virtual environment.
 """
 
 import logging
+import warnings
+
+warnings.filterwarnings(
+    "ignore",
+    category=UserWarning,
+    module="langchain_core._api.deprecation",
+)
 from langchain_ollama import OllamaLLM
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
@@ -42,7 +49,7 @@ logging.basicConfig(filename="logs/researcher.log", level=logging.INFO)
 
 def research(plan: str):
     logging.info("Researcher: Starting research based on plan.")
-    llm=OllamaLLM(model="mistral",temperature=0)
+    llm = OllamaLLM(model="mistral", temperature=0)
     data_dir = Path("data")
     text_files = list(data_dir.glob("*.txt"))
 
@@ -66,8 +73,8 @@ def research(plan: str):
         "Synthesize key themes, avoid redundancy, and highlight any contrasting points.\n\n"
         "{corpus}"
     )
-    chain=prompt|llm|StrOutputParser()
-    result = chain.invoke({"plan":plan})
+    chain = prompt | llm | StrOutputParser()
+    result = chain.invoke({"plan": plan, "corpus": corpus or ""})
     logging.info(f"Researcher: Research summary:\n{result}")
     return result
 

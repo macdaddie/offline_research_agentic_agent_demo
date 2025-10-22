@@ -17,7 +17,8 @@ esac
 
 GOAL=$(gum input --placeholder "Enter your goal (e.g. Ask about a personal subject not known to an LLM)")
 gum style --foreground 212 "🎯 Goal: $GOAL"
-GOAL="${GOAL}. If you don't know, say I don't know"
+GOAL="${GOAL}. If you don't know the exact answer, say I don't know"
+gum style --width 80 $GOAL
 sleep 1
 
 # --- LLM-Only Mode ---
