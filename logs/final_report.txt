@@ -1,13 +1,7 @@
- Title: Expert Enterprise Architect Profile - Charles Storm Webster
+ Report Summary:
 
-Charles Storm Webster is an accomplished Enterprise Architect with a diverse skill set encompassing cloud computing, managed services, and large-scale IT infrastructure design. His key competencies include enterprise and solution architecture, managed services & ITIL frameworks, multi-cloud & hybrid IT strategy, database development, application management, and performance & capacity optimization.
+Charles Storm Webster presents a robust IT infrastructure background, with a notable focus on cloud computing, managed services, and database management. His professional portfolio showcases significant experience in designing and managing databases, particularly Oracle databases, for various projects such as workflow automation, disaster-resilient architecture, and infrastructure modernization.
 
-Throughout his career, Charles has demonstrated a proven ability to drive business transformation, technical innovation, and customer success in mission-critical environments. He has worked extensively with cloud platforms such as AWS, Azure, VMware, and OpenShift, and enterprise storage solutions like Dell EMC and NetApp.
+Webster's expertise extends to other database systems like MySQL and Microsoft SQL Server, and he is proficient in utilizing DevOps tools including Liquibase, Terraform, and Ansible. His certifications in multiple platforms such as AWS, Azure, Red Hat OpenShift, Oracle, Cisco, and ITIL Foundations further underscore his versatility and commitment to staying current with the latest technologies.
 
-Proficient in operating systems including Linux, UNIX, Windows, and macOS, and database systems such as Oracle, MySQL, Microsoft SQL Server, Charles also has expertise in security & compliance, DevOps & automation tools like Kubernetes, Liquibase, Terraform, Ansible, and ITIL frameworks.
-
-Some of his major achievements include transforming a manual order management process into an automated Azure-based solution for a premier social media company, architecting successful hybrid cloud services for Vodafone's US expansion, and leading the design of a multi-site Oracle RAC Stretch Cluster powering Europe’s largest e-commerce event.
-
-Currently, Charles holds the position of Customer Enterprise Architect (Jan 2022 – Present), where he is responsible for workflow automation, network modernization, strategic business growth, and proof of concept development. Prior to this, he has held positions as Solution Consultant (Cloud) at Vodafone US, Technical Service Director at Vodafone US, Lead Hosting Solution Manager at Cable & Wireless Worldwide, and Hosting Solution Manager at Cable & Wireless, among others.
-
-Charles is currently pursuing the Azure AI Engineer certification and holds several other certifications such as AWS Certified Solutions Architect, Red Hat OpenShift, Oracle 9i & 8i OCP, Cisco CCNA, and ITIL Foundations. He earned a Bachelor of Science (BSc/Hons) in Information Technology from the University of Teesside.
+Currently, he is pursuing an Azure AI Engineer certification, demonstrating a continued focus on expanding his skillset in the realm of artificial intelligence and machine learning. Overall, Charles Storm Webster's background suggests a highly skilled professional capable of managing complex database projects and adapting to various cloud platforms.
