@@ -1,17 +1,21 @@
-Planner log
-INFO:root:Planner: Planning task for goal: Tell me about charles storm webster's database skills. If you don't know about charles storm webster's database skills say "I don't know". If you don't know the exact answer, say I don't know
+planner log
+INFO:root:Planner: Planning task for goal: write me a report on charles webster's database skills and if you don't know about charles webster then say "I don't know". If you don't know the exact answer, say I don't know
 INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
 INFO:root:Planner: Plan generated:
- To fulfill the goal of discussing Charles Storm Webster's database skills, the following steps can be taken:
+ To write a report on Charles Webster's database skills, the following steps can be taken:
 
-1. Research: Gather information about Charles Storm Webster to find out if there is any publicly available data regarding his professional background and expertise in database management.
+1. Research: Gather information about Charles Webster to determine if he has any known background or experience in database management. This can be done by searching online databases, professional networking sites, and academic publications.
 
-2. Identify relevant sources: Look for reliable sources such as LinkedIn profiles, academic publications, or professional websites that provide details about Charles Storm Webster's career and skills.
+2. Identify Relevant Skills: Based on the research, identify the specific skills related to database management that are relevant to Charles Webster. These may include SQL programming, database design, data modeling, database administration, and database security.
 
-3. Analyze the information: Examine the gathered data to determine if there is any mention of database skills specifically, including experience with specific database management systems, programming languages, or projects related to databases.
+3. Analyze Evidence: Look for evidence of these skills in Charles Webster's professional history, such as past job roles, projects he has worked on, or any certifications he holds. This can be found through his LinkedIn profile, resume, or other online sources.
 
-4. Summarize findings: Based on the analyzed information, create a summary that highlights Charles Storm Webster's database skills and experiences.
+4. Compile Information: Organize the gathered information into a coherent report format, including an introduction, body, and conclusion. The body of the report should detail each skill, provide evidence supporting his proficiency in that skill, and explain how he has applied these skills in his career.
 
-5. Verify accuracy: Cross-check the gathered data from multiple sources to ensure the accuracy of the summary.
+5. Write Report: Draft the report using clear and concise language, focusing on providing a comprehensive overview of Charles Webster's database skills while maintaining an objective tone. Include any relevant examples or case studies to support your findings.
 
-6. Present the information: Compile the verified information into a coherent response that discusses Charles Storm Webster's database skills, if applicable. If no relevant information is found, state "I don't know" as the response.
+6. Edit and Review: Review the report for grammar, spelling, and formatting errors. Ensure that the information is accurate and well-organized before finalizing the report.
+
+7. Finalize Report: Once the report has been edited and reviewed, save it in a suitable format (such as Microsoft Word or PDF) and include any necessary appendices or references.
+
+If I don't know about Charles Webster, the report cannot be written, and I would have to respond with "I don't know."
