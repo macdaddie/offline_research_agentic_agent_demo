@@ -1,0 +1,320 @@
+:data-uri:
+:icons: font
+:source-highlighter: highlight.js
+:highlightjs-theme: monokai
+:stem:
+:experimental:
+:revealjs_theme: kyndryl
+:revealjs_transition: fade
+:revealjs_slideNumber: true
+// PlantUML document attributes
+// :revealjsdir: https://cdn.jsdelivr.net/npm/reveal.js@5
+:revealjsdir: ./reveal.js/
+:plantuml-jar-path: opt/plantuml/libexec/plantuml.jar
+// :revealjs_customtheme: /Volumes/Charles10/charles/template/css/kyn_reactjs_adco_slide_template.css
+:plantuml-format: svg
+:diagram-cache-path: ./.diagram-cache
+:revealjs_progress: true
+:backend: revealjs
+:revealjs_width: 1920
+:revealjs_height: 1080
+:revealjs_minScale: 0.2
+:revealjs_maxScale: 1.5
+// in slide directory: git clone -b 4.5.0 --depth 1 https://github.com/hakimel/reveal.js.git
+= Understanding Agentic AI 
+
+---
+
+*Agentic AI* is one of the most talked-about concepts in 2025.  
+But what does *agentic* really mean?  
+
+---
+
+[.notes]
+--
+* Last week we talked about Agentic AI
+* Seemed clear that we all had different views on what that meant
+* Made me think I wasn't as clear on what I thought it was and what kyndryl thought it was
+* So I wrote a very simple, off line report writing LLM with agentic interfaces to pull in external data sources to help me understand 
+* And I pulled some notes together so I could share it with you.
+* You may be no clearer ant the end of this than when we started!
+-- 
+
+== The Core Idea
+
+[quote, "AI Research Community (circa 1980s)"]
+Agency = the capacity to perceive, reason, and act intentionally.
+
+[.notes]
+--
+* Agentic AI has been around for a long time
+* I thought this definition of _agency_ was useful
+--
+
+=== Agentic AI systems exhibit autonomy
+* They **perceive** their environment.  
+* They **decide** what to do next.  
+* They **act** to achieve goals.  
+* They **learn** from outcomes.
+
+These traits have been around a long time — in robotics, reinforcement learning, and rule-based planning systems.
+
+---
+[.notes]
+--
+
+[cols="1,3"]
+|===
+| Capability | Description
+
+| *Perception*
+| Observing and interpreting the environment (e.g., sensors, APIs, event streams).
+
+| *Reasoning / Planning*
+| Making decisions toward goals using symbolic logic, RL, or probabilistic models.
+
+| *Action*
+| Performing changes in the environment — from robotic motion to API calls.
+
+| *Learning*
+| Adapting based on feedback or performance metrics.
+|===
+
+* Agentic systems form **closed feedback loops**: *sense → think → act → learn.*
+
+--
+
+== Classic Corporate Agentic AI Examples 
+
+[cols="2,2,3", options="header", width=100%]
+|===
+| *Domain* | *Corporate Example(s)* | *Agentic Function*
+
+| Logistics
+| UPS ORION
+| Dynamic route optimization and re-planning to minimize cost and time.
+
+| Warehousing
+| Amazon Fulfillment (Kiva Systems)
+| Multi-agent coordination for warehouse item retrieval and delivery.
+
+| Finance
+| Goldman Sachs SecDB, JP Morgan Athena, Renaissance Medallion
+| Autonomous trading and risk optimization under market constraints.
+
+| Airlines
+| Sabre, PROS Pricing, Amadeus
+| Continuous optimization of scheduling and dynamic pricing to maximize load and profit.
+
+| Manufacturing
+| GM Flexible Manufacturing, Ford Automation Systems
+| Adaptive robotic systems that reconfigure and optimize for production goals.
+|===
+
+---
+
+== Classic Corporate Agentic AI Examples (Continued)
+
+[cols="2,2,3", options="header", width=100%]
+|===
+| *Domain* | *Corporate Example(s)* | *Agentic Function*
+
+| Retail Supply Chain
+| Walmart SCM Platform
+| Distributed agentic optimization of logistics, inventory, and demand forecasting.
+
+| Industrial Process Control
+| Siemens PCS 7, ABB Advant OCS, Honeywell Experion
+| Goal-seeking process control maintaining efficiency, safety, and stability.
+
+| Building & Energy Management
+| Johnson Controls Metasys, Siemens Desigo, Honeywell Tridium
+| Energy and comfort optimization through adaptive sensor-driven control.
+
+| Customer Service
+| Genesys Intelligent Routing, Avaya Predictive Dialer
+| Goal-based call routing and load balancing to improve response and sales outcomes.
+
+| Pharma / R&D
+| IBM Watson Drug Discovery, Schrödinger AutoDesign
+| Autonomous hypothesis generation and compound optimization in drug discovery.
+|===
+
+[.notes]
+--
+Even before LLMs, **Agentic AI was everywhere** —
+embedded invisibly in logistics, finance, manufacturing, and infrastructure systems,
+quietly *pursuing goals, adapting to change, and optimizing outcomes* without fanfare.
+--
+== Why are is Agentic AI such a buzz word, then?
+
+It's because of the hype around LLMs and how *agentic AI* helps it realise it's potential.
+
+[.notes]
+--
+* My opinion: It's because of the hype around LLMs. ChatGPT has brought AI front of everybody - like Television or the World Wide Web
+* First, LLMs were a bit rubbish but it quickly got better and that was because of *Agents* - and agents can tailor LLMs to your environment.
+** Specifically your corporate environment!
+--
+
+=== Large Language Models (LLMs) excel at:
+* Understanding and generating natural language  
+* Reasoning over text, summarizing, and rewriting  
+* Acting as universal interfaces to information and code  
+* Adapting quickly through prompting rather than retraining  
+
+[.notes]
+--
+* Very good at natural language
+* Have a vast but unchanging *Foundation Model*
+--
+
+=== But LLMs alone are limited
+[.text-left]
+* They *don’t have memory* — every response is stateless  
+* They *don’t take initiative* — they only react to prompts  
+* They *can’t act autonomously* — no planning or tool use on their own  
+* They *can't learn* - the foundation model is fixed until it's retrained.
+* They *hallucinate* because they lack real-world feedback loops  
+
+[.text-left]
+→ *In short:* An LLM is a brilliant conversational brain — but without a body, memory, or purpose all it does is talk!
+
+== How Agentic AI Helps
+
+[.text-left]
+Agentic AI adds the missing pieces::
+* *Goal-driven behaviour* — agents plan, reason, and decide what to do next  
+* *Tool use* — they call APIs, search the web, run code, and interact with systems (MCP)
+* *Memory and feedback* — agents learn from prior results to improve over time  
+* *Coordination* — multiple agents can collaborate or specialize in tasks  
+
+[.notes]
+--
+* Agents create the closed loop feebback missing from strict LLMS: sense -> think -> act -> learn
+--
+
+=== Agentic AI & LLMs
+
+image::./images/agentic_llm.jpg[width=65%]
+
+[.notes]
+--
+* What's missing from this diagram is the orchestrator
+** The orchestrator coordinates the process flow of who does what, when
+
+[horizontal]
+Agents:: Could be something that pulls files from sharepoint, could be a control system interface, could be the LLM itself writing API calls or project report in the persona of a project manager
+Chat History:: Something that Stores the dialogue context — previous turns, user intent, and decisions - *for continuity*.
+* Mechanisms: token buffer, sliding windows, vector stores, or summary-based memory.
+User Profile::
+* Holds persistent traits: role, preferences, permissions, domain expertise.
+* Guides tone, reasoning depth, and tool access (e.g., “finance user” vs “developer”).
+* Stored in secure metadata or external user DB; referenced at runtime.
+Conversation State:: 
+* Tracks what’s happening right now in a session: *current goal, task progress, chosen tools, and pending actions*.
+* Mechanism: in memory session variables, JSON state objects, vector DBs (for longer sessions)
+Observability & Analytics::
+* Monitors agent b heavier and performance in production.
+* Metrics: latency, success/failure rate, tool usage, reasoning steps, user satisfaction.
+* Tools: OpenTelemetry, LangSmith, Prometheus, Datadog, or custom dashboards.
+* Goal: make reasoning traceable and optimize user experience + cost.
+--
+
+=== Together, this means
+[.text-left]
+* LLMs → provide cognition 
+* Agentic AI → provides agency  
+
+[.text-left]
+The buzz is back because we can now combine::
+* Scalable reasoning (LLMs)  
+* with autonomous execution (agents)  
+* to create systems that *think, act, and adapt* — not just talk.
+
+== Modern Corporate Agentic AI Examples
+
+[cols="2,2,3", options="header", width=100%]
+|===
+| *Domain* | *Example* | *Agentic Role / Function*
+
+| Productivity
+| Microsoft Copilot (Office, GitHub, Windows)
+| Multi-tool agent performing planning, code generation, document writing, and analysis from natural goals.
+
+| General AI Assistant
+| ChatGPT with Tools 
+| Selects and executes code or data operations autonomously to achieve user goals.
+
+| CRM / Sales
+| Salesforce Einstein Copilot
+| Orchestrates multi-step customer workflows and report generation.
+
+| Cloud & DevOps
+| Amazon Q
+| Reason over infrastructure and perform resource optimization autonomously.
+
+|===
+
+[.notes]
+--
+* I've used Amazon Q - very impressive
+* Just give it a prompt that you want a coffee shop website with payment services and it will:
+. State the Goal: Coffee shop website with payments.
+. Scaffold frontend using React.
+. Create backend API endpoints for products and orders.
+. Add DynamoDB schema for menu items and transactions.
+. Integrate payment API.
+. Configure Amplify Hosting for deployment.
+--
+
+=== Modern Corporate Agentic AI Examples (Continued)
+
+[cols="2,2,3", options="header", width=100%]
+|===
+| *Domain* | *Example* | *Agentic Role / Function*
+
+| Productivity / Workspace
+| Google Duet AI
+| Multi-step task planning for documents, sheets, and projects.
+
+| Finance
+| JPMorgan IndexGPT, Athena
+| Goal-driven financial analysis, report generation, and compliance reasoning.
+
+| IT & Support Automation
+| ServiceNow Assist
+| Executes autonomous ticket resolution and policy creation workflows.
+
+| Automotive
+| Tesla, GM AI Support Systems
+| LLM + diagnostic reasoning to generate and schedule maintenance actions.
+
+| IT Operations
+| Dynatrace Davis AI, Splunk AI Ops
+| Continuous anomaly detection, reasoning, and autonomous remediation.
+|===
+
+[.notes]
+--
+=== 🔍 Key Insight
+
+Agentic AI is *already embedded* in mainstream corporate tools —
+it plans, reasons, and acts under the covers of “assistants” and “copilots,”
+transforming LLMs from chatbots into *goal-driven autonomous collaborators*.
+-- 
+
+== Kyndryl's view
+link:https://kyndryl.sharepoint.com/sites/AICIO/SitePages/AI-Mental-Model.aspx[This is how Kyndryl sees Agentic AI for the Enterprise]
+
+
+== Demo: Report Writer
+image::./images/llm_demo.png[]
+
+[.notes]
+--
+* Report Writer
+** Specifically writes reports on data sources that don't exist on the internet and therefore are not in the LLMs foundation model.
+* I've written it so that you can see all the agents working and the feedback that they provide to get to the end result
+--
+== FIN
